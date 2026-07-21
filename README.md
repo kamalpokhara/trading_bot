@@ -12,21 +12,22 @@ A simplified CLI trading bot for placing Market and Limit orders on Binance Futu
 ## Project Structure
 
 trading_bot/
-bot/
-client.py # Binance client wrapper (testnet)
-orders.py # Order placement logic
-validators.py # Input validation
-logging_config.py # Logging setup
-cli.py # CLI entry point
-requirements.txt
-README.md
+├── bot/
+│   ├── client.py          # Binance client wrapper (testnet)
+│   ├── orders.py          # Order placement logic
+│   ├── validators.py      # Input validation
+│   └── logging_config.py  # Logging setup
+├── logs/                  # Log files output directory
+├── cli.py                 # CLI entry point
+├── requirements.txt
+└── README.md
 
 ## Setup
 
 1. **Clone the repo**
 
 ```bash
-   git clone <repo-url>
+   git clone https://github.com/kamalpokhara/trading_bot
    cd trading_bot
 ```
 
